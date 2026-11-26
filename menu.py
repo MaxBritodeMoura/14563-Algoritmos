@@ -16,7 +16,10 @@ while (True): #Faz primeiro e testa depois
     except ValueError:
         print("Erro: opção inválida! Tente novamente")
         continue
-    
+    #verifica opçãoes do menu
+    if op_menu > 4 and  op_menu < 9 or op_menu > 9 or op_menu <1:
+        print("Erro: Esta opção é inválida! tente novamente.")
+        continue
     
     match op_menu: #em piseudocodigo seria o escolha
         case 1:
